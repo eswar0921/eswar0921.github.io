@@ -1,0 +1,6 @@
+{
+  "name": "ESWAR — A Study in Digital Craft",
+  "description": "Personal portfolio of Eswar, a software engineer building intelligent systems across AI evaluation, market microstructure, code intelligence, data engineering, and real-time collaboration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
